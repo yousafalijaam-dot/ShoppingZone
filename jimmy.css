@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.a{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;  
+    align-items: center;
+    padding: 20PX;
+    margin: left 250px;
+    border-radius: 50%;
+}
+.logo{
+    margin-right: 400px;
+    
+}
+navbar{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+    display:inline-block
+    list-item style type none; 
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+    border: solid;
+    border-radius: 5px;
+}   
+a{
+    text-decoration: none;
+    color: #130f0f;
+}
+p{
+    color: #555;
+}
+.container{
+    max-width: 1500px;
+    margin: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+.row{
+    display: flex;
+     align-items: center;
+     text-wrap: wrap;
+     justify-content: space-around;
+}
+.col-2{
+    flex-basis: 70%;
+    min-width:10px;
+}
+.col-2 img{
+    max-width: 500%;
+    padding: 30px 30;
+    margin-left: 250px;
+    
+}
+.col-2 h1{
+    font-size: 50px; 
+    line-height: 60px;
+    margin: 25px  0;
+}
+.BTN{
+    display: inline-block;
+    background: #ff523b;
+    color: #fff;
+    padding: 20px 10px;
+    margin: 30px 0;
+    border-radius: 10px;
+    transition: background 0.5s;
+}
+.BTN:hover{
+    background-color: #563434;
+}
+.all{
+    background: radial-gradient(#fff,#ffd6d6);
+}
+.all.row{
+    margin-top: 70px;
+}
+.categories{
+    margin: 70px 0;
+}
+.col-3{
+    flex-basis: 30%;
+    min-width: 300px;
+    margin-bottom: 30px;
+}
+.col-3 img{
+    width: 50%;
+    margin-inline: 50px;
+}
+.small container{
+    max-width: 720px;
+    margin: auto;
+    padding-left: 175px;
+    padding-right: 175px;
+}
+.col-4{
+    
+    flex-basis: 25%;
+    padding: 10px;
+    min-width: 150px;
+    margin-bottom: 50px;
+    transition: transform 0.5s;
+} 
+.col-4 img{
+    width: 100%;
+    display: flex;
+    gap: 100px;
+   
+}
+.title{
+    text-align: center;
+    margin: 0 auto 80px;
+    position: relative;
+    line-height: 60px;
+    color: #555;
+}
+.title::after{
+    content:"";
+    background-color: #ff523b;
+    width: 80px; 
+    height: 5px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+h4{
+    color: #555;
+    font-weight: normal;
+}
+.col-4 p{
+    font-size: 14px;
+}
+.rating .fa{
+    color: #ff523b;
+}
+.col-4:hover{
+    transform: translateY(-5px);
+}
+.col-5
+{
+    display: flex;
+    flex-wrap: wrap
+}
+.jam{
+    text-align: center;
+}
